@@ -1,8 +1,5 @@
 # Etapes pour effectuer un interfaçage entre un programme Java pour accéder via IMAP / POP /SMTP sur Exchange Office 365.
 
-Cette page explique la configuration au niveau azure pour autoriser l'accès.
-
-
 ## Obtenir un compte Développeur Microsoft
 Il est possible d'obtenir un compte de développement microsoft gratuit à l'adresse suivante https://developer.microsoft.com/en-us/microsoft-365/dev-program
 La mise à disposition peut prendre quelques jours, suivant les disponibilités du service.
