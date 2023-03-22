@@ -1,5 +1,6 @@
-# Etapes pour effectuer un interfaçage entre un programme Java pour accéder IMAP / POP /SMTP avec un Exchange Office 365.
-Cette page explique la configuration au niveau azure pour autoriser l'accès
+# Etapes pour effectuer un interfaçage entre un programme Java pour accéder via IMAP / POP /SMTP sur Exchange Office 365.
+
+Cette page explique la configuration au niveau azure pour autoriser l'accès.
 
 
 ## Obtenir un compte Développeur Microsoft
